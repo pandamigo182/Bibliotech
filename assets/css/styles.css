@@ -1,0 +1,427 @@
+/**
+ * BIBLIOTECH - Estilos principales
+ * Tema: Umbreon Shiny
+ * @author Edwin Juárez
+ * @version 1.0
+ */
+
+/* Variables CSS - Paleta Umbreon Shiny Mejorada */
+:root {
+  --umbreon-bg: #0F1419;           /* Fondo oscuro principal - más suave */
+  --umbreon-card: #1A1F2E;         /* Fondo de tarjetas - mejor contraste */
+  --umbreon-accent: #F4D03F;       /* Amarillo dorado - menos saturado */
+  --umbreon-glow: #5DADE2;         /* Azul eléctrico - más suave */
+  --umbreon-text: #EAECEE;         /* Texto principal - mejor legibilidad */
+  --umbreon-text-muted: #AEB6BF;   /* Texto secundario - mejor contraste */
+  --umbreon-border: #2C3E50;       /* Bordes - más visibles */
+  --umbreon-hover: #212F3D;        /* Hover states - más sutil */
+  --umbreon-success: #58D68D;      /* Verde éxito - más suave */
+  --umbreon-warning: #F39C12;      /* Naranja advertencia - mejor contraste */
+  --umbreon-error: #EC7063;        /* Rojo error - menos agresivo */
+  --umbreon-info: #85C1E9;         /* Azul información */
+  --umbreon-shadow: rgba(93, 173, 226, 0.15); /* Sombra más sutil */
+  --umbreon-gradient: linear-gradient(135deg, #1A1F2E 0%, #212F3D 100%);
+}
+
+/* Reset y configuración base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--umbreon-bg);
+  color: var(--umbreon-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.container-fluid {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  background-color: var(--umbreon-card);
+  border-bottom: 2px solid var(--umbreon-accent);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px var(--umbreon-shadow);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-kodigo {
+  height: 40px;
+  width: auto;
+  filter: drop-shadow(0 0 5px var(--umbreon-glow));
+}
+
+.umbreon-icon {
+  height: 35px;
+  width: auto;
+  filter: drop-shadow(0 0 5px var(--umbreon-glow));
+}
+
+/* Navegación */
+.nav {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--umbreon-text);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background-color: var(--umbreon-hover);
+  color: var(--umbreon-accent);
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  background-color: var(--umbreon-accent);
+  color: var(--umbreon-bg);
+}
+
+/* Contenido principal */
+.main-content {
+  flex: 1;
+  padding: 2rem 0;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--umbreon-accent);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 10px var(--umbreon-glow);
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid var(--umbreon-glow);
+  padding-bottom: 0.5rem;
+}
+
+/* Tarjetas */
+.card {
+  background: var(--umbreon-gradient);
+  border: 1px solid var(--umbreon-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px var(--umbreon-shadow);
+  border-color: var(--umbreon-glow);
+}
+
+.card-header {
+  border-bottom: 1px solid var(--umbreon-border);
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  color: var(--umbreon-accent);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background-color: var(--umbreon-accent);
+  color: var(--umbreon-bg);
+}
+
+.btn-primary:hover {
+  background-color: #E6C200;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--umbreon-glow);
+  color: var(--umbreon-bg);
+}
+
+.btn-secondary:hover {
+  background-color: #1FC4D9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(42, 219, 240, 0.3);
+}
+
+.btn-success {
+  background-color: var(--umbreon-success);
+  color: white;
+}
+
+.btn-warning {
+  background-color: var(--umbreon-warning);
+  color: white;
+}
+
+.btn-danger {
+  background-color: var(--umbreon-error);
+  color: white;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--umbreon-accent);
+  color: var(--umbreon-accent);
+}
+
+.btn-outline:hover {
+  background-color: var(--umbreon-accent);
+  color: var(--umbreon-bg);
+}
+
+/* Formularios */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--umbreon-text);
+  font-weight: 500;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--umbreon-border);
+  border-radius: 8px;
+  background-color: var(--umbreon-hover);
+  color: var(--umbreon-text);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--umbreon-glow);
+  box-shadow: 0 0 10px var(--umbreon-shadow);
+}
+
+.form-control::placeholder {
+  color: var(--umbreon-text-muted);
+}
+
+/* Grid system */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.col {
+  flex: 1;
+  padding: 0 15px;
+}
+
+.col-1 { flex: 0 0 8.333333%; }
+.col-2 { flex: 0 0 16.666667%; }
+.col-3 { flex: 0 0 25%; }
+.col-4 { flex: 0 0 33.333333%; }
+.col-6 { flex: 0 0 50%; }
+.col-8 { flex: 0 0 66.666667%; }
+.col-12 { flex: 0 0 100%; }
+
+/* Utilidades */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }
+
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+.p-4 { padding: 2rem; }
+
+/* Alertas */
+.alert {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid;
+}
+
+.alert-success {
+  background-color: rgba(76, 175, 80, 0.1);
+  border-color: var(--umbreon-success);
+  color: var(--umbreon-success);
+}
+
+.alert-warning {
+  background-color: rgba(255, 152, 0, 0.1);
+  border-color: var(--umbreon-warning);
+  color: var(--umbreon-warning);
+}
+
+.alert-error {
+  background-color: rgba(244, 67, 54, 0.1);
+  border-color: var(--umbreon-error);
+  color: var(--umbreon-error);
+}
+
+.alert-info {
+  background-color: rgba(42, 219, 240, 0.1);
+  border-color: var(--umbreon-glow);
+  color: var(--umbreon-glow);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--umbreon-card);
+  border-top: 2px solid var(--umbreon-accent);
+  padding: 2rem 0;
+  margin-top: auto;
+  text-align: center;
+}
+
+.footer-content {
+  color: var(--umbreon-text-muted);
+}
+
+.footer-heart {
+  color: var(--umbreon-accent);
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Efectos especiales Umbreon */
+.umbreon-glow {
+  box-shadow: 0 0 20px var(--umbreon-glow);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px var(--umbreon-glow); }
+  to { box-shadow: 0 0 30px var(--umbreon-glow), 0 0 40px var(--umbreon-glow); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .header-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .row {
+    flex-direction: column;
+  }
+  
+  .col, .col-1, .col-2, .col-3, .col-4, .col-6, .col-8, .col-12 {
+    flex: 0 0 100%;
+  }
+}
+
+/* Página en construcción */
+.construccion {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.construccion-icon {
+  font-size: 4rem;
+  color: var(--umbreon-accent);
+  margin-bottom: 2rem;
+}
+
+.construccion h2 {
+  color: var(--umbreon-glow);
+  margin-bottom: 1rem;
+}
+
+.construccion p {
+  color: var(--umbreon-text-muted);
+  font-size: 1.1rem;
+}
